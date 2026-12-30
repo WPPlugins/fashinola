@@ -1,0 +1,91 @@
+.fashinola-page-heading {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 8px;
+	padding: 0;
+	font-size: 23px;
+	font-weight: 400;
+	line-height: 1.3;
+}
+
+.fashinola-page-heading__icon,
+.fashinola-inline-icon {
+	display: block;
+	flex-shrink: 0;
+	object-fit: contain;
+	background: transparent;
+}
+
+.fashinola-page-heading__title {
+	margin: 0;
+}
+
+.fashinola-modal__title-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-width: 0;
+}
+
+.fashinola-modal__title-wrap h2 {
+	margin: 0;
+}
+
+.fashinola-modal__header-main .fashinola-inline-icon {
+	width: 24px;
+	height: 24px;
+}
+
+/* Admin menu. Core fades bitmap icons; the color logo stays full strength. */
+#adminmenu #toplevel_page_fashinola-generations .wp-menu-image img {
+	width: 20px;
+	height: 20px;
+	padding: 7px 0 0;
+	object-fit: contain;
+	opacity: 1;
+}
+
+/* Plugins list (Installed Plugins). */
+.plugins .plugin-title img.fashinola-plugin-icon {
+	float: left;
+	width: 128px;
+	height: 128px;
+	padding: 0 12px 0 0;
+	object-fit: contain;
+	background: transparent;
+}
+
+/* Fallback when markup injection is unavailable. */
+tr[data-plugin="fashinola/fashinola.php"] .plugin-title strong:not(:has(img.fashinola-plugin-icon))::before {
+	content: "";
+	display: block;
+	float: left;
+	width: 64px;
+	height: 64px;
+	margin: 0 12px 0 0;
+	background: var(--fashinola-brand-icon) center / contain no-repeat;
+}
+
+/* WooCommerce → Settings tab (classic nav tabs + settings UI). */
+body.woocommerce_page_wc-settings .nav-tab-wrapper a[href*="tab=fashinola"],
+body.woocommerce_page_wc-settings a[href*="tab=fashinola"] {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+body.woocommerce_page_wc-settings .nav-tab-wrapper a[href*="tab=fashinola"]::before,
+body.woocommerce_page_wc-settings a[href*="tab=fashinola"]::before {
+	content: "";
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	flex-shrink: 0;
+	background: var(--fashinola-brand-icon) center / contain no-repeat;
+}
+
+body.woocommerce_page_wc-settings a[href*="tab=fashinola"] .wc-settings-nav-tab-icon,
+body.woocommerce_page_wc-settings a[href*="tab=fashinola"] svg {
+	display: none !important;
+}

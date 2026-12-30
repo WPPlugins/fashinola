@@ -1,0 +1,233 @@
+/**
+ * Fashinola settings styles for WooCommerce → Settings → Fashinola.
+ */
+
+.woocommerce_page_wc-settings #mainform > .fashinola-settings-docs {
+	margin: 16px 0 4px;
+	max-width: 720px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.woocommerce_page_wc-settings #mainform .forminp-fashinola-secret {
+	max-width: 400px;
+	width: 400px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field-row th {
+	vertical-align: top;
+	padding-top: 22px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field-row td {
+	vertical-align: top;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field {
+	display: block;
+	width: 100%;
+	max-width: 400px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__input-wrap {
+	position: relative;
+	display: flex;
+	align-items: stretch;
+	width: 100%;
+	min-height: 36px;
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	box-shadow: 0 0 0 transparent;
+	transition: border-color 0.05s ease-in-out, box-shadow 0.05s linear;
+	box-sizing: border-box;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__input-wrap:hover {
+	border-color: #787c82;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__input-wrap:focus-within {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: 2px solid transparent;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__input,
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__masked {
+	display: block;
+	flex: 1 1 auto;
+	width: 100% !important;
+	max-width: none !important;
+	min-width: 0;
+	min-height: 34px;
+	height: auto;
+	margin: 0 !important;
+	padding: 6px 10px;
+	border: 0 !important;
+	border-radius: 4px 0 0 4px;
+	background: transparent !important;
+	box-shadow: none !important;
+	color: #1d2327;
+	font-size: 14px;
+	line-height: 1.4;
+	box-sizing: border-box;
+	float: none;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__input:focus {
+	outline: none;
+	box-shadow: none !important;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__masked {
+	display: flex;
+	align-items: center;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	letter-spacing: 0.02em;
+	user-select: none;
+	cursor: default;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__toggle {
+	position: static;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 36px;
+	width: 36px;
+	min-width: 36px;
+	height: auto;
+	min-height: 34px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-left: 1px solid #dcdcde;
+	border-radius: 0 3px 3px 0;
+	background: #f6f7f7;
+	color: #50575e;
+	cursor: pointer;
+	box-shadow: none;
+	transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__toggle:hover,
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__toggle:focus {
+	color: #2271b1;
+	background: #f0f6fc;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__toggle:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: -2px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__toggle .dashicons {
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+	line-height: 1;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field[data-visible="1"] .fashinola-secret-field__toggle {
+	color: #2271b1;
+	background: #f0f6fc;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__input[hidden],
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field__masked[hidden] {
+	display: none !important;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-secret-field-row .description {
+	margin-top: 8px;
+}
+
+@media screen and (max-width: 782px) {
+	.woocommerce_page_wc-settings #mainform .forminp-fashinola-secret,
+	.woocommerce_page_wc-settings #mainform .fashinola-secret-field {
+		width: 100%;
+		max-width: none;
+	}
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account-row > td {
+	padding-top: 8px;
+	padding-bottom: 16px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account h3 {
+	margin: 0 0 8px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__meta {
+	margin: 12px 0;
+	max-width: 640px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__meta div {
+	display: flex;
+	gap: 16px;
+	margin: 0 0 8px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__meta dt {
+	flex: 0 0 180px;
+	margin: 0;
+	font-weight: 600;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__meta dd {
+	margin: 0;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account .button {
+	margin-right: 8px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__confirm {
+	margin-top: 12px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__confirm > summary {
+	display: inline-block;
+	width: auto;
+	list-style: none;
+	cursor: pointer;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__confirm > summary::-webkit-details-marker {
+	display: none;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__confirm > p {
+	margin: 8px 0;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__notice {
+	margin: 12px 0;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__notice + .fashinola-account__notice {
+	margin-top: 8px;
+}
+
+.woocommerce_page_wc-settings #mainform .fashinola-account__pricing-link {
+	font-weight: 600;
+}
+
+@media screen and (max-width: 782px) {
+	.woocommerce_page_wc-settings #mainform .fashinola-account__meta div {
+		display: block;
+	}
+
+	.woocommerce_page_wc-settings #mainform .fashinola-account__meta dt {
+		margin-bottom: 2px;
+	}
+}

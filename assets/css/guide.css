@@ -1,0 +1,822 @@
+.fashinola-guide-wrap {
+	max-width: 1120px;
+}
+
+.fashinola-guide-hero {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px 24px;
+	margin: 12px 0 24px;
+	padding: 24px 28px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: linear-gradient(135deg, #f6f7f7 0%, #fff 55%, #f0f6fc 100%);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.fashinola-guide-hero__eyebrow {
+	margin: 0 0 4px;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #2271b1;
+}
+
+.fashinola-guide-wrap > .fashinola-page-heading {
+	margin-bottom: 0;
+}
+
+.fashinola-guide-hero__title {
+	margin: 0 0 8px;
+	padding: 0;
+	font-size: 22px;
+	line-height: 1.3;
+}
+
+.fashinola-guide-hero__lead {
+	margin: 0;
+	max-width: 640px;
+	font-size: 15px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-hero__docs {
+	margin: 12px 0 0;
+	max-width: 640px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-hero__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.fashinola-guide-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.fashinola-guide-card {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 20px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	color: #1d2327;
+	text-decoration: none;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.fashinola-guide-card:hover,
+.fashinola-guide-card:focus {
+	border-color: #2271b1;
+	box-shadow: 0 4px 12px rgba(34, 113, 177, 0.12);
+	transform: translateY(-1px);
+	color: #1d2327;
+}
+
+.fashinola-guide-card__icon {
+	width: 36px;
+	height: 36px;
+	font-size: 36px;
+	color: #2271b1;
+}
+
+.fashinola-guide-card__title {
+	margin: 0;
+	font-size: 18px;
+	line-height: 1.3;
+}
+
+.fashinola-guide-card__summary {
+	margin: 0;
+	flex: 1;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #50575e;
+}
+
+.fashinola-guide-card__meta {
+	font-size: 12px;
+	color: #787c82;
+}
+
+.fashinola-guide-subnav {
+	margin-bottom: 20px;
+	padding: 8px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	overflow-x: auto;
+}
+
+.fashinola-guide-subnav ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.fashinola-guide-subnav a {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 999px;
+	color: #50575e;
+	text-decoration: none;
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+.fashinola-guide-subnav a:hover,
+.fashinola-guide-subnav a:focus {
+	background: #f0f6fc;
+	color: #135e96;
+}
+
+.fashinola-guide-subnav a.is-active {
+	background: #2271b1;
+	color: #fff;
+}
+
+.fashinola-guide-article {
+	padding: 24px 28px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.fashinola-guide-section h2 {
+	margin: 28px 0 12px;
+	font-size: 20px;
+}
+
+.fashinola-guide-section h2:first-child {
+	margin-top: 0;
+}
+
+.fashinola-guide-intro {
+	margin: 0 0 20px;
+	font-size: 15px;
+	line-height: 1.65;
+	color: #1d2327;
+}
+
+.fashinola-guide-docs {
+	margin: -8px 0 24px;
+	max-width: 720px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-overview-lead {
+	margin: 0 0 16px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-overview-formula {
+	margin: 8px 0 28px;
+	padding: 20px 20px 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.fashinola-guide-overview-formula__steps {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr auto 1fr;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 16px;
+	text-align: center;
+}
+
+.fashinola-guide-overview-formula__step {
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #50575e;
+}
+
+.fashinola-guide-overview-formula__symbol {
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1;
+	color: #787c82;
+}
+
+.fashinola-guide-gallery--overview-strips {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	margin: 12px 0 28px;
+}
+
+.fashinola-guide-figure--strip {
+	max-width: none;
+	border-color: #c3c4c7;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.fashinola-guide-figure--strip img {
+	width: 100%;
+	height: auto;
+}
+
+.fashinola-guide-figure--strip figcaption {
+	padding: 10px 14px;
+	font-size: 13px;
+	text-align: left;
+	background: #fff;
+	border-top: 1px solid #dcdcde;
+}
+
+.fashinola-guide-formula {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	margin: 24px 0;
+	padding: 20px;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.fashinola-guide-formula__item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	max-width: 220px;
+}
+
+.fashinola-guide-formula__item--wide {
+	max-width: 460px;
+}
+
+.fashinola-guide-formula__pair {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 8px;
+	width: 100%;
+}
+
+.fashinola-guide-formula__label {
+	font-size: 13px;
+	font-weight: 600;
+	text-align: center;
+	color: #50575e;
+}
+
+.fashinola-guide-formula__plus,
+.fashinola-guide-formula__equals {
+	font-size: 28px;
+	font-weight: 700;
+	color: #787c82;
+}
+
+.fashinola-guide-columns {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+
+.fashinola-guide-callout {
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f9f9f9;
+}
+
+.fashinola-guide-callout h3 {
+	margin: 0 0 8px;
+	font-size: 16px;
+}
+
+.fashinola-guide-callout p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.55;
+	color: #50575e;
+}
+
+.fashinola-guide-gallery {
+	display: grid;
+	gap: 16px;
+	margin: 16px 0;
+}
+
+.fashinola-guide-gallery--3 {
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.fashinola-guide-section--model-images .fashinola-guide-gallery--3 {
+	align-items: stretch;
+}
+
+@media (min-width: 640px) {
+	.fashinola-guide-section--model-images .fashinola-guide-gallery--3 {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+.fashinola-guide-section--model-images .fashinola-guide-figure {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.fashinola-guide-section--model-images .fashinola-guide-figure img {
+	width: 100%;
+	height: auto;
+	flex: 0 0 auto;
+}
+
+.fashinola-guide-section--model-images .fashinola-guide-figure figcaption {
+	display: flex;
+	flex: 1 0 auto;
+	align-items: center;
+	justify-content: center;
+	min-height: 52px;
+	margin-top: auto;
+	text-align: center;
+}
+
+.fashinola-guide-product-lead {
+	margin: 0 0 12px;
+	font-size: 14px;
+	line-height: 1.55;
+	color: #50575e;
+}
+
+.fashinola-guide-gallery--product-cards {
+	grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+	align-items: stretch;
+}
+
+.fashinola-guide-figure--product-card {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	min-height: 0;
+}
+
+.fashinola-guide-figure--product-card .fashinola-guide-figure__media {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 1 1 auto;
+	box-sizing: border-box;
+	height: 212px;
+	padding: 10px 10px 8px;
+	background: #f6f7f7;
+}
+
+.fashinola-guide-figure--product-card .fashinola-guide-figure__media img {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	height: auto;
+	max-height: 100%;
+	margin: 0 auto;
+	object-fit: contain;
+	vertical-align: middle;
+}
+
+.fashinola-guide-figure--product-card figcaption {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 auto;
+	box-sizing: border-box;
+	min-height: 52px;
+	margin: 0;
+	padding: 8px 10px;
+	text-align: center;
+}
+
+.fashinola-guide-figure {
+	position: relative;
+	margin: 0;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	overflow: hidden;
+	background: #fff;
+}
+
+.fashinola-guide-figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+	vertical-align: middle;
+}
+
+.fashinola-guide-figure figcaption {
+	padding: 8px 10px;
+	font-size: 12px;
+	line-height: 1.4;
+	color: #50575e;
+	background: #f6f7f7;
+	border-top: 1px solid #dcdcde;
+}
+
+.fashinola-guide-figure--good {
+	border-color: #00a32a;
+}
+
+.fashinola-guide-figure--bad {
+	border-color: #d63638;
+}
+
+.fashinola-guide-badge {
+	position: absolute;
+	top: 8px;
+	left: 8px;
+	z-index: 1;
+	padding: 3px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #fff;
+}
+
+.fashinola-guide-badge--good {
+	background: #00a32a;
+}
+
+.fashinola-guide-badge--bad {
+	background: #d63638;
+}
+
+.fashinola-guide-checklist {
+	margin: 0 0 20px;
+	padding: 0;
+	list-style: none;
+}
+
+.fashinola-guide-checklist li {
+	position: relative;
+	margin: 0 0 8px;
+	padding-left: 24px;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.fashinola-guide-checklist--good li::before,
+.fashinola-guide-checklist--bad li::before {
+	position: absolute;
+	left: 0;
+	top: 1px;
+	font-weight: 700;
+}
+
+.fashinola-guide-checklist--good li::before {
+	content: "✓";
+	color: #00a32a;
+}
+
+.fashinola-guide-checklist--bad li::before {
+	content: "✕";
+	color: #d63638;
+}
+
+.fashinola-guide-tryon-examples,
+.fashinola-guide-tryon-results {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	margin: 16px 0 8px;
+}
+
+.fashinola-guide-tryon-example__title {
+	margin: 0 0 10px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.fashinola-guide-tryon-pair {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+	gap: 12px;
+	align-items: start;
+	margin: 0;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.fashinola-guide-tryon-pair__item {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	min-width: 0;
+}
+
+.fashinola-guide-tryon-pair__role {
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: #50575e;
+}
+
+.fashinola-guide-tryon-pair__symbol {
+	align-self: center;
+	padding-top: 28px;
+	font-size: 22px;
+	font-weight: 700;
+	color: #787c82;
+}
+
+.fashinola-guide-figure--tryon-input {
+	margin: 0;
+}
+
+.fashinola-guide-figure--tryon-input img {
+	width: 100%;
+	height: auto;
+}
+
+.fashinola-guide-tryon-result {
+	margin: 0;
+	padding: 16px;
+	max-width: 380px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.fashinola-guide-tryon-results {
+	flex-wrap: wrap;
+	flex-direction: row;
+	align-items: flex-start;
+}
+
+.fashinola-guide-tryon-result .fashinola-guide-tryon-pair__role {
+	display: block;
+	margin-bottom: 8px;
+}
+
+.fashinola-guide-figure--tryon-result {
+	margin: 0;
+}
+
+.fashinola-guide-figure--tryon-result img {
+	width: 100%;
+	height: auto;
+}
+
+.fashinola-guide-figure--tryon-result figcaption {
+	padding: 10px 12px;
+	font-size: 12px;
+	line-height: 1.45;
+	text-align: left;
+	background: #fff;
+	border-top: 1px solid #dcdcde;
+}
+
+.fashinola-guide-step-note {
+	margin: 12px 0 0;
+	padding: 10px 12px;
+	border-left: 3px solid #2271b1;
+	border-radius: 0 4px 4px 0;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #50575e;
+	background: #f0f6fc;
+}
+
+.fashinola-guide-steps {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: fashinola-guide-step;
+}
+
+.fashinola-guide-step {
+	display: flex;
+	gap: 16px;
+	margin: 0 0 24px;
+	padding-bottom: 24px;
+	border-bottom: 1px solid #eef0f2;
+	counter-increment: fashinola-guide-step;
+}
+
+.fashinola-guide-step:last-child {
+	margin-bottom: 0;
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.fashinola-guide-step::before {
+	content: counter(fashinola-guide-step);
+	flex: 0 0 36px;
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	background: #2271b1;
+	color: #fff;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 36px;
+	text-align: center;
+}
+
+.fashinola-guide-step__content {
+	flex: 1;
+	min-width: 0;
+}
+
+.fashinola-guide-step__content h2 {
+	margin: 0 0 8px;
+	font-size: 18px;
+}
+
+.fashinola-guide-step__content p {
+	margin: 0 0 12px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-step__content p:last-child {
+	margin-bottom: 0;
+}
+
+.fashinola-guide-step__content .fashinola-guide-figure {
+	max-width: 360px;
+	margin-top: 12px;
+}
+
+.fashinola-guide-tip {
+	margin-bottom: 28px;
+	padding-bottom: 28px;
+	border-bottom: 1px solid #eef0f2;
+}
+
+.fashinola-guide-tip:last-of-type {
+	border-bottom: 0;
+	padding-bottom: 0;
+}
+
+.fashinola-guide-tip h2 {
+	margin-top: 0;
+	font-size: 18px;
+}
+
+.fashinola-guide-tip p {
+	margin: 0 0 12px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-compare {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 16px;
+}
+
+.fashinola-guide-compare--cards {
+	align-items: stretch;
+	grid-template-columns: repeat(auto-fit, minmax(172px, 1fr));
+}
+
+.fashinola-guide-note {
+	margin-top: 8px;
+	padding: 16px 18px;
+	border-left: 4px solid #72aee6;
+	border-radius: 0 8px 8px 0;
+	background: #f0f6fc;
+}
+
+.fashinola-guide-note h2 {
+	margin-top: 0;
+	font-size: 16px;
+}
+
+.fashinola-guide-note p {
+	margin: 0 0 12px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #50575e;
+}
+
+.fashinola-guide-note p:last-child {
+	margin-bottom: 0;
+}
+
+.fashinola-guide-defs {
+	margin: 0 0 8px;
+}
+
+.fashinola-guide-defs div {
+	padding: 12px 0;
+	border-bottom: 1px solid #eef0f2;
+}
+
+.fashinola-guide-defs div:last-child {
+	border-bottom: 0;
+}
+
+.fashinola-guide-defs dt {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.fashinola-guide-defs dd {
+	margin: 4px 0 0;
+	color: #50575e;
+}
+
+@media (max-width: 782px) {
+	.fashinola-guide-hero {
+		padding: 18px;
+	}
+
+	.fashinola-guide-article {
+		padding: 18px;
+	}
+
+	.fashinola-guide-formula {
+		flex-direction: column;
+	}
+
+	.fashinola-guide-formula__plus,
+	.fashinola-guide-formula__equals {
+		transform: rotate(90deg);
+	}
+
+	.fashinola-guide-overview-formula__steps {
+		grid-template-columns: 1fr;
+		gap: 4px;
+	}
+
+	.fashinola-guide-overview-formula__symbol {
+		display: none;
+	}
+
+	.fashinola-guide-overview-formula__step::before {
+		display: block;
+		margin-bottom: 2px;
+		font-size: 10px;
+		font-weight: 500;
+		letter-spacing: normal;
+		text-transform: none;
+		color: #787c82;
+	}
+
+	.fashinola-guide-overview-formula__step:nth-child(1)::before {
+		content: "1";
+	}
+
+	.fashinola-guide-overview-formula__step:nth-child(3)::before {
+		content: "2";
+	}
+
+	.fashinola-guide-overview-formula__step:nth-child(5)::before {
+		content: "3";
+	}
+
+	.fashinola-guide-tryon-pair {
+		grid-template-columns: 1fr;
+	}
+
+	.fashinola-guide-tryon-pair__symbol {
+		padding-top: 0;
+		justify-self: center;
+		transform: rotate(90deg);
+	}
+
+	.fashinola-guide-tryon-result {
+		max-width: none;
+	}
+
+	.fashinola-guide-tryon-results {
+		flex-direction: column;
+	}
+}

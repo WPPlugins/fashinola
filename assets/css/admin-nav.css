@@ -1,0 +1,53 @@
+.fashinola-admin-nav {
+	margin: 0 0 16px;
+	padding: 0;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.fashinola-admin-nav__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.fashinola-admin-nav__item {
+	margin: 0 0 -1px;
+}
+
+.fashinola-admin-nav__item a {
+	display: inline-block;
+	padding: 10px 16px;
+	border: 1px solid transparent;
+	border-bottom: 0;
+	border-radius: 4px 4px 0 0;
+	color: #50575e;
+	text-decoration: none;
+	font-size: 14px;
+	font-weight: 500;
+	background: transparent;
+}
+
+.fashinola-admin-nav__item a:hover,
+.fashinola-admin-nav__item a:focus {
+	color: #135e96;
+}
+
+.fashinola-admin-nav__item.is-active a {
+	border-color: #c3c4c7;
+	border-bottom-color: #f0f0f1;
+	background: #fff;
+	color: #1d2327;
+}
+
+.fashinola-admin-subtitle {
+	margin: 0 0 12px;
+	font-size: 16px;
+	font-weight: 600;
+}
+
+.fashinola-listing-links {
+	margin: 0 0 12px;
+}

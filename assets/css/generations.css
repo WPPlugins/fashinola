@@ -1,0 +1,34 @@
+.fashinola-generations-table img {
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border-radius: 2px;
+}
+
+.fashinola-generations-tablenav {
+	height: auto;
+	margin: 6px 0 12px;
+}
+
+.fashinola-generations-per-page {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	float: left;
+	margin: 0;
+}
+
+.fashinola-generations-per-page label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.wrap .fashinola-generations-per-page .button {
+	margin: 0;
+}
+
+.fashinola-generations-table + .tablenav.bottom {
+	margin-top: 8px;
+}
